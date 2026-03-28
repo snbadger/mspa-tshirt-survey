@@ -1,0 +1,33 @@
+# Large binary files
+*.pdf
+*.pptx
+*.xlsx
+*.docx
+*.zip
+*.tar.gz
+
+# macOS artifacts
+.DS_Store
+__MACOSX/
+
+# iCloud sync artifacts
+*.icloud
+.Trash/
+
+# Node modules (if any)
+node_modules/
+
+# Large media
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.png
+*.jpg
+*.jpeg
+
+# Plaud recordings (large)
+Plaud_Notes/
+
+# Career archive (large, not needed for Claude Code)
+Career_Archive/
